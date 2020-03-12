@@ -15,5 +15,5 @@ Study git first step:
    38  vi test01  
    39  git add test01  
    40  git commit  
-   41  git push -u origin master
-   42  git log
+   41  git push -u origin master  
+   42  git log  
