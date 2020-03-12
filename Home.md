@@ -1,10 +1,12 @@
 Welcome to the Selfstudy wiki!
 
  
-Study git first step:
+Study git first step:  
 
-   28  git init
-   29  ls
+   28  git init  
+
+   29  ls  
+
    30  git add README.md
    31  git commit -m "first commit"
    32  git remote add origin https://github.com/Jony196/Selfstudy.git
